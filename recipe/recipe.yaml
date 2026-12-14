@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: backrefs
-  version: "8.3.1"
+  version: "8.3.2"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/backrefs-${{ version }}.tar.gz
-  sha256: 7b76f39c09d29740a6323be8d613cd9abee3068321c98ba8eb871ed23428eb20
+  sha256: 11eee061c0c5886aed8396d8f6cf6ace80bc41e31903012af39c0415751042af
 
 build:
   number: 0
